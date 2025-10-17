@@ -1,0 +1,72 @@
+[
+    {
+        "description": "Salary",
+        "category": "Other",
+        "amount": 2000.0,
+        "type": "income",
+        "date": "2024-10-01"
+    },
+    {
+        "description": "Freelance Work",
+        "category": "Other",
+        "amount": 500.0,
+        "type": "income",
+        "date": "2024-10-01"
+    },
+    {
+        "description": "Groceries",
+        "category": "Food",
+        "amount": 50.0,
+        "type": "expense",
+        "date": "2024-10-02"
+    },
+    {
+        "description": "Gas",
+        "category": "Transport",
+        "amount": 30.0,
+        "type": "expense",
+        "date": "2024-10-02"
+    },
+    {
+        "description": "245800",
+        "category": "Food",
+        "amount": 52549000.0,
+        "type": "income",
+        "date": "2025-09-26"
+    },
+    {
+        "description": "58460",
+        "category": "Other",
+        "amount": 64594200.0,
+        "type": "income",
+        "date": "2025-09-26"
+    },
+    {
+        "description": "4540",
+        "category": "Food",
+        "amount": 426200.0,
+        "type": "income",
+        "date": "2025-09-26"
+    },
+    {
+        "description": "54300",
+        "category": "Food",
+        "amount": 6594400.0,
+        "type": "income",
+        "date": "2025-09-26"
+    },
+    {
+        "description": "Lll",
+        "category": "Kkk",
+        "amount": 123.0,
+        "type": "expense",
+        "date": "2025-10-17"
+    },
+    {
+        "description": "51080",
+        "category": "Utilities",
+        "amount": 5400000.0,
+        "type": "income",
+        "date": "2025-09-26"
+    }
+]
